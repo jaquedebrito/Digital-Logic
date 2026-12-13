@@ -273,8 +273,7 @@ O projeto inclui análises completas de síntese:
 
 #### 6.4 Datasheets
 
-- `Datasheet PT2262-2272-1-1.pdf` - Especificação completa
-- `PT2262.pdf` - Referência adicional
+Os datasheets do PT2262/PT2272 (Princeton Technology Corp.) não estão incluídos neste repositório; estão disponíveis no site do fabricante.
 
 ---
 

@@ -294,7 +294,12 @@ cat codificador_pt2262_gates.rpt     # Gate count
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+My own work in this repository (code, testbenches, scripts, reports and documentation) is licensed under the [MIT License](LICENSE).
+
+**Third-party materials are not included** and belong to their authors:
+- PT2262/PT2272 datasheets (Princeton Technology Corp.)
+
+*Meu próprio trabalho neste repositório está sob a licença MIT. Materiais de terceiros (listados acima) não estão incluídos e pertencem aos seus autores.*
 
 ## 🤝 Contributing
 

@@ -56,3 +56,7 @@ transcript
 # OS files
 Thumbs.db
 .directory
+
+# Third-party materials (not included in this repository)
+PT2262*.pdf
+Datasheet PT2262*.pdf

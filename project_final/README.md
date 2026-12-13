@@ -10,8 +10,6 @@ This repository contains the final project for the **Digital Logic** course, foc
 
 ```
 project_final/
-├── Datasheet PT2262-2272-1-1.pdf         # Datasheet for the PT2262/2272 chip
-├── PT2262.pdf                            # Additional datasheet reference
 ├── codificador/                          # Encoder implementation
 │   ├── codificador_pt2262.sv             # Verilog code for PT2262 encoder
 │   ├── codificador_tb.sv                 # Testbench for the encoder
@@ -55,8 +53,7 @@ Detailed synthesis reports for the encoder, including:
 - **Generic Datapath**: `codificador_pt2262_datapath_generic.rpt`
 
 ### 4. Datasheets
-- **Datasheet PT2262-2272-1-1.pdf**: Comprehensive datasheet for the PT2262/2272 chips.
-- **PT2262.pdf**: Additional resource for reference.
+The PT2262/PT2272 datasheets (Princeton Technology Corp.) are not included in this repository; they are available from the manufacturer and datasheet sites.
 
 ---
 
